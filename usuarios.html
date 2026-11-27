@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usuarios - Secador Interactivo</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/crud.css">
+</head>
+<body>
+
+<nav>
+  <img src="imagenes/indmex.avif" alt="Indamex" class="logo">
+  <div class="botones">
+    <a class="boton-link" href="index.html">&larr; Volver al visor</a>
+  </div>
+  <div id="barraUsuario"></div>
+</nav>
+
+<main class="crud-main">
+  <div class="crud-barra">
+    <h2>Usuarios</h2>
+    <button id="btnNuevo">+ Nuevo usuario</button>
+    <span id="estado" class="estado"></span>
+  </div>
+
+  <table class="crud-tabla">
+    <thead>
+      <tr><th>Usuario</th><th>Nombre</th><th>Rol</th><th>Estado</th><th></th></tr>
+    </thead>
+    <tbody id="cuerpoTabla"></tbody>
+  </table>
+
+  <div id="formOverlay" class="form-overlay">
+    <form id="formUsuario" class="form-equipo">
+      <h3>Nuevo usuario</h3>
+      <fieldset>
+        <legend>Cuenta</legend>
+        <label class="campo">
+          <span>Usuario (para entrar)</span>
+          <input type="text" name="usuario" required autocomplete="off">
+        </label>
+        <label class="campo">
+          <span>Nombre completo</span>
+          <input type="text" name="nombre">
+        </label>
+        <label class="campo">
+          <span>Rol</span>
+          <select name="rol" required>
+            <option value="admin">Admin — edita equipos y todo lo demás</option>
+            <option value="operador" selected>Operador — ve equipos y cambia el semáforo</option>
+            <option value="consulta">Consulta — solo ve equipos</option>
+          </select>
+        </label>
+        <label class="campo">
+          <span>Contraseña (mínimo 6 caracteres)</span>
+          <input type="password" name="password" required minlength="6" autocomplete="new-password">
+        </label>
+      </fieldset>
+      <div class="form-acciones">
+        <button type="button" id="btnCancelar">Cancelar</button>
+        <button type="submit" class="guardar">Crear usuario</button>
+      </div>
+    </form>
+  </div>
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/usuarios.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+.boton-link {
+  color: #f0f0f0;
+  text-decoration: none;
+  padding: 10px 16px;
+}
+.boton-link:hover {
+  text-decoration: underline;
+}
+.editor-main {
+  height: auto;
+  overflow: visible;
+  padding: 16px;
+}
+.editor-barra {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  position: sticky;
+  top: 56px;
+  z-index: 9;
+  background: rgba(30, 30, 40, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 12px 8px;
+  border-radius: 0 0 10px 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+.editor-barra button {
+  background: #2c2c2c;
+  color: #f0f0f0;
+  border: 1px solid #444;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.editor-barra button:hover {
+  background: #444;
+}
+.editor-barra button.guardar {
+  background: #0078d4;
+  border-color: #0078d4;
+}
+.editor-barra button.guardar:hover {
+  background: #0086ec;
+}
+.estado {
+  font-size: 14px;
+  color: #ccc;
+}
+.estado.ok { color: #27ae60; }
+.estado.error { color: #e74c3c; }
+
+.tabla-equipos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.tabla-equipos th, .tabla-equipos td {
+  border: 1px solid #444;
+  padding: 6px 8px;
+  text-align: left;
+  vertical-align: top;
+}
+.tabla-equipos th {
+  background: #111;
+  position: sticky;
+  top: 112px;
+  z-index: 8;
+}
+.tabla-equipos tr:nth-child(even) {
+  background: #262626;
+}
+.tabla-equipos input[type="text"],
+.tabla-equipos input[type="number"],
+.tabla-equipos select,
+.tabla-equipos textarea {
+  width: 100%;
+  min-width: 120px;
+  background: #1e1e1e;
+  color: #f0f0f0;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 4px 6px;
+  font-family: inherit;
+  font-size: 13px;
+}
+.tabla-equipos textarea {
+  min-width: 200px;
+  min-height: 50px;
+  resize: vertical;
+}
+.tabla-equipos input[type="number"] {
+  width: 70px;
+  min-width: 70px;
+}
+.tabla-equipos button.eliminar {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.tabla-equipos button.eliminar:hover {
+  background: #c0392b;
+}

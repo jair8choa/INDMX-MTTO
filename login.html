@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ingresar - Secador Interactivo</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+  body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .login-caja {
+    background: rgba(30, 30, 40, 0.55);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 36px 40px;
+    width: 90%;
+    max-width: 360px;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+  }
+  .login-caja img.logo {
+    height: 36px;
+    filter: brightness(0) invert(1);
+    margin-bottom: 20px;
+  }
+  .login-caja h1 {
+    font-size: 20px;
+    margin: 0 0 24px;
+    color: #fff;
+  }
+  .campo {
+    display: block;
+    margin-bottom: 16px;
+  }
+  .campo span {
+    display: block;
+    font-size: 12px;
+    color: #aaa;
+    margin-bottom: 4px;
+  }
+  .campo input {
+    width: 100%;
+    background: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 14px;
+  }
+  #btnEntrar {
+    width: 100%;
+    background: #0078d4;
+    border: 1px solid #0078d4;
+    color: #fff;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 4px;
+  }
+  #btnEntrar:hover { background: #0086ec; }
+  #error {
+    color: #e74c3c;
+    font-size: 13px;
+    margin: 0 0 12px;
+    min-height: 16px;
+  }
+</style>
+</head>
+<body>
+
+<div class="login-caja">
+  <img src="imagenes/indmex.avif" alt="Indamex" class="logo">
+  <h1>Secador Interactivo</h1>
+  <form id="formLogin">
+    <p id="error"></p>
+    <label class="campo">
+      <span>Usuario</span>
+      <input type="text" id="usuario" autocomplete="username" required autofocus>
+    </label>
+    <label class="campo">
+      <span>Contraseña</span>
+      <input type="password" id="password" autocomplete="current-password" required>
+    </label>
+    <button type="submit" id="btnEntrar">Entrar</button>
+  </form>
+</div>
+
+<script>
+  const form = document.getElementById("formLogin");
+  const error = document.getElementById("error");
+
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    error.textContent = "";
+
+    fetch("/api/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        usuario: document.getElementById("usuario").value,
+        password: document.getElementById("password").value,
+      }),
+    })
+      .then(res => res.json().then(data => ({ ok: res.ok, data })))
+      .then(({ ok, data }) => {
+        if (ok) {
+          const params = new URLSearchParams(location.search);
+          location.href = params.get("next") || "index.html";
+        } else {
+          error.textContent = data.error || "No se pudo iniciar sesión.";
+        }
+      })
+      .catch(err => {
+        error.textContent = "No se pudo conectar con el servidor: " + err;
+      });
+  });
+</script>
+
+</body>
+</html>

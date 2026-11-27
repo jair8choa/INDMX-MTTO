@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Base de datos (contiene datos sensibles y contraseñas)
+data/secador.db
+data/*.db
+data/*.sqlite
+
+# Logs del servidor
+server_out.log
+server_err.log
+*.log
+
+# Scripts de migración / utilidades one-shot
+migrar_datos.py
+migrar_a_sqlite.py
+crear_auth.py
+actualizar_semaforo.py
+
+# Sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo

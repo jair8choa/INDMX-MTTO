@@ -1,0 +1,2599 @@
+{
+  "ALTA PRESION.jpg": [
+    {
+      "x": 23,
+      "y": 26,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-33",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 19,
+      "y": 31,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-77",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 22,
+      "y": 33,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-34",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 20,
+      "y": 38,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-32",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 25,
+      "y": 38,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-35",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 22,
+      "y": 44,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-302",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 22,
+      "y": 51,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "MLS-302",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel medio (Mid Level Switch)"
+      }
+    },
+    {
+      "x": 16,
+      "y": 54,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-36",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 22,
+      "y": 58,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "LLS-302",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel bajo (Low Level Switch) "
+      }
+    },
+    {
+      "x": 21,
+      "y": 67,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-74",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 17,
+      "y": 70,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-37",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 30,
+      "y": 75,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-17",
+        "Tipo": "",
+        "Potencia": "—",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 38,
+      "y": 39,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-115",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 6 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 38,
+      "y": 56,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-215",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 35,
+      "y": 68,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "LLS-317",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel bajo (Low Level Switch)"
+      }
+    },
+    {
+      "x": 49,
+      "y": 63,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-22",
+        "Tipo": "",
+        "Potencia": "—",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 35,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV002",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 43,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VFA-1",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 58,
+      "y": 42,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-230",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 71,
+      "y": 43,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-116",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 400 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 72,
+      "y": 56,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-30",
+        "Tipo": "",
+        "Potencia": "70 HP",
+        "Velocidad": "1,778 RPM (VDF-03)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 82,
+      "y": 56,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-31",
+        "Tipo": "",
+        "Potencia": "0.25 HP",
+        "Velocidad": "3,400 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 70,
+      "y": 73,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-32",
+        "Tipo": "",
+        "Potencia": "0.5 HP",
+        "Velocidad": "1,700 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 82,
+      "y": 73,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-AUX",
+        "Tipo": "",
+        "Potencia": "0.18 HP",
+        "Velocidad": "1,700 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    }
+  ],
+  "CUARTOMAQUINAS.jpg": [
+    {
+      "x": 10,
+      "y": 76,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-224",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 10,
+      "y": 82,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV004",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 10,
+      "y": 87,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-26",
+        "Tipo": "",
+        "Potencia": "10 HP",
+        "Velocidad": "1,800 RPM (VDF-05)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 21,
+      "y": 72,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-225",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 21,
+      "y": 78,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV005",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 21,
+      "y": 84,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-27",
+        "Tipo": "",
+        "Potencia": "7.5 HP",
+        "Velocidad": "3,444 RPM (VDF-16)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 73,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-227",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 34,
+      "y": 79,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV006",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 84,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-28",
+        "Tipo": "",
+        "Potencia": "7.5 HP",
+        "Velocidad": "3,444 RPM (VDF-17)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 78,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-23",
+        "Tipo": "",
+        "Potencia": "100 HP",
+        "Velocidad": "1,800 RPM (VDF-02)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 53,
+      "y": 65,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-223",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 53,
+      "y": 70,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV003",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 53,
+      "y": 76,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-25",
+        "Tipo": "",
+        "Potencia": "10 HP",
+        "Velocidad": "1,800 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 60,
+      "y": 83,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-219",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 400°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 60,
+      "y": 88,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "FCV007",
+        "Tipo": "Válvula de control de flujo",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 60,
+      "y": 93,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-119",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 10 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 69,
+      "y": 56,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-217",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 400°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 69,
+      "y": 77,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-29",
+        "Tipo": "",
+        "Potencia": "3 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    }
+  ],
+  "EVAPORADOR.jpg": [
+    {
+      "x": 23,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-14",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-17",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-20",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 15,
+      "y": 13,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-101",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 19,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-102",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 19,
+      "y": 34,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-202",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 31,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-103",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 31,
+      "y": 34,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-203",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 41,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-104",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 41,
+      "y": 34,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-204",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 23,
+      "y": 39,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-13",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 39,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-16",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 39,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-19",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 19,
+      "y": 47,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-305",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 15,
+      "y": 55,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-12",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 29,
+      "y": 55,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-15",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 41,
+      "y": 55,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-18",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 17,
+      "y": 64,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-306",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 28,
+      "y": 64,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-309",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 40,
+      "y": 64,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-311",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 20,
+      "y": 68,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-307",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 31,
+      "y": 68,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-310",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 43,
+      "y": 68,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-312",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 30,
+      "y": 74,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-06",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,600 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 74,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-15",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,600 RPM (VDF-15)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 5,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-07",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-07)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 12,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-08",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-08)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 20,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-09",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-09)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 27,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-10",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-10)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-11",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-11)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 42,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-12",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-12)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 53,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-25",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 63,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-27",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 69,
+      "y": 2,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-25",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 51,
+      "y": 10,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-206",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 51,
+      "y": 15,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PCV006",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 51,
+      "y": 18,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-28",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 61,
+      "y": 10,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-110",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 10 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 61,
+      "y": 15,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-319",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 71,
+      "y": 11,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-21",
+        "Tipo": "",
+        "Potencia": "30 HP",
+        "Velocidad": "3,540 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 78,
+      "y": 11,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-54",
+        "Tipo": "",
+        "Potencia": "10 HP",
+        "Velocidad": "900 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 51,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-105",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 51,
+      "y": 31,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-205",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 60,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-106",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 56,
+      "y": 36,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-22",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 67,
+      "y": 27,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-107",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 5 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 51,
+      "y": 42,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PVC001",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 51,
+      "y": 47,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VFA-2",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 60,
+      "y": 42,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-111",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 10 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 59,
+      "y": 55,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-24",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 70,
+      "y": 39,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-308",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 50,
+      "y": 64,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-313",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 59,
+      "y": 64,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-315",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 53,
+      "y": 68,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-314",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 53,
+      "y": 77,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "FT-402",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "500 a 2500 kg/m3",
+        "Descripción": "Transmisor de flujo"
+      }
+    },
+    {
+      "x": 67,
+      "y": 75,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-05",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,600 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 68,
+      "y": 85,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-16",
+        "Tipo": "",
+        "Potencia": "5.5 HP",
+        "Velocidad": "3,600 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 75,
+      "y": 73,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-78",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 75,
+      "y": 77,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-42",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 75,
+      "y": 80,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-43",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 81,
+      "y": 83,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-201",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 81,
+      "y": 89,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "LLS-316",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel bajo (Low Level Switch)"
+      }
+    },
+    {
+      "x": 51,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-13",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-13)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 59,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-14",
+        "Tipo": "",
+        "Potencia": "4 HP",
+        "Velocidad": "3,400 RPM (VDF-14)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 67,
+      "y": 92,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-108",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 9 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 78,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-18 / M-19",
+        "Tipo": "",
+        "Potencia": "5.5 HP",
+        "Velocidad": "1,440 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    }
+  ],
+  "PRECAMARA.jpg": [
+    {
+      "x": 33,
+      "y": 12,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "LLS-320",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel bajo (Low Level Switch)"
+      }
+    },
+    {
+      "x": 33,
+      "y": 19,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-76",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 38,
+      "y": 16,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-29",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 43,
+      "y": 18,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-04",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 15,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-30",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 18,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-31",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 55,
+      "y": 15,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-303",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 42,
+      "y": 31,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-304",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 42,
+      "y": 37,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-211",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 50,
+      "y": 36,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-210",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 50,
+      "y": 42,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PCV003",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 28,
+      "y": 36,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-207",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 28,
+      "y": 39,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PCV002",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 28,
+      "y": 47,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-208",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 28,
+      "y": 49,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PCV004",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 28,
+      "y": 56,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-209",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 28,
+      "y": 60,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PCV005",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 56,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-05",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 56,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-06",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 37,
+      "y": 90,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-04",
+        "Tipo": "",
+        "Potencia": "5.5 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 48,
+      "y": 92,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-10",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 48,
+      "y": 95,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-11",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 79,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-03",
+        "Tipo": "",
+        "Potencia": "10 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 58,
+      "y": 80,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-02",
+        "Tipo": "",
+        "Potencia": "10 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 63,
+      "y": 56,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-02",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 68,
+      "y": 56,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-03",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 72,
+      "y": 54,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-41",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 72,
+      "y": 57,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-40",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 67,
+      "y": 69,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "HLS-301",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel alto (High Level Switch)"
+      }
+    },
+    {
+      "x": 67,
+      "y": 74,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "MLS-301",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel medio (Mid Level Switch)"
+      }
+    },
+    {
+      "x": 67,
+      "y": 79,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "LLS-301",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Sensor de nivel bajo (Low Level Switch)"
+      }
+    },
+    {
+      "x": 75,
+      "y": 72,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-01",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 78,
+      "y": 77,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-38",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 78,
+      "y": 80,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-39",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 82,
+      "y": 77,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VD-01",
+        "Tipo": "Válvula desviadora",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 82,
+      "y": 80,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VD-02",
+        "Tipo": "Válvula desviadora",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 85,
+      "y": 77,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-07",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 85,
+      "y": 80,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-08",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 81,
+      "y": 83,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-09",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 80,
+      "y": 90,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "FT-401",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 15 m3/h",
+        "Descripción": "Transmisor de flujo"
+      }
+    },
+    {
+      "x": 73,
+      "y": 94,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-01",
+        "Tipo": "",
+        "Potencia": "5.5 HP",
+        "Velocidad": "— RPM (VDF-06)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 52,
+      "y": 93,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-20",
+        "Tipo": "",
+        "Potencia": "— HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    }
+  ],
+  "SECADOR.jpg": [
+    {
+      "x": 31,
+      "y": 9,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-115",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 6 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 45,
+      "y": 9,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VAP-02",
+        "Tipo": "Válvula de alta presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 40,
+      "y": 9,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VAP-01",
+        "Tipo": "Válvula de alta presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 9,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VAP-03",
+        "Tipo": "Válvula de alta presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 12,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-55",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 45,
+      "y": 13,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-219",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 400°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 36,
+      "y": 14,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-56",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 33,
+      "y": 16,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-52",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 17,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "PVC007",
+        "Tipo": "Válvula de control de presión",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 33,
+      "y": 20,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-221",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 200°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 45,
+      "y": 25,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-24",
+        "Tipo": "",
+        "Potencia": "7.5 HP",
+        "Velocidad": "1,758 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 44,
+      "y": 32,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-121",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 1 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 50,
+      "y": 35,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-54",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 38,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "ZI-602",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": "Indicador de posición"
+      }
+    },
+    {
+      "x": 32,
+      "y": 47,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-46",
+        "Tipo": "",
+        "Potencia": "150 HP",
+        "Velocidad": "1,780 RPM (VDF-01)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 58,
+      "y": 12,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-57",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 56,
+      "y": 14,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-58",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 59,
+      "y": 17,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-58",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 60,
+      "y": 20,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-220",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 200°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 60,
+      "y": 44,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-44 / M-45",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 38,
+      "y": 56,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-33 / M-34",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 46,
+      "y": 56,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-35 / M-36",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 64,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-49",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 28,
+      "y": 64,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-37",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "1,720 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 34,
+      "y": 67,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "EV-2",
+        "Tipo": "Electroválvula",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 41,
+      "y": 69,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-48",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 47,
+      "y": 70,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-39",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "1,730 RPM (VDF-18)",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 36,
+      "y": 72,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-73",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 42,
+      "y": 74,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "EV-1",
+        "Tipo": "Electroválvula",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 24,
+      "y": 74,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "DPT-117",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-500 a 500 mmCA",
+        "Descripción": "Transmisor de presión diferencial"
+      }
+    },
+    {
+      "x": 32,
+      "y": 75,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-47",
+        "Tipo": "",
+        "Potencia": "— HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 77,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-59",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 36,
+      "y": 79,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-46",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 41,
+      "y": 79,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-47",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 24,
+      "y": 80,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "DPT-118",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-500 a 500 mmCA",
+        "Descripción": "Transmisor de presión diferencial"
+      }
+    },
+    {
+      "x": 50,
+      "y": 82,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-48",
+        "Tipo": "",
+        "Potencia": "— HP",
+        "Velocidad": "— RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 35,
+      "y": 82,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-60",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 42,
+      "y": 84,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-50",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 27,
+      "y": 86,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-129",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 4 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 27,
+      "y": 90,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-130",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-1 a 5 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 35,
+      "y": 92,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-47",
+        "Tipo": "",
+        "Potencia": "7.5 HP",
+        "Velocidad": "2,870 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 46,
+      "y": 92,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-40 / M-41",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "900 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 54,
+      "y": 55,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "DPT-124",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "-500 a 500 mmCA",
+        "Descripción": "Transmisor de presión diferencial"
+      }
+    },
+    {
+      "x": 63,
+      "y": 61,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-38",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "1,730 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 58,
+      "y": 64,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "EV-3",
+        "Tipo": "Electroválvula",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 58,
+      "y": 74,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "TT-218",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0° a 100°",
+        "Descripción": "Transmisor de temperatura"
+      }
+    },
+    {
+      "x": 61,
+      "y": 79,
+      "tipo": "sensor",
+      "datos": {
+        "Código": "PT-131",
+        "Tipo": "",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "0 a 2.5 bar",
+        "Descripción": "Transmisor de presión"
+      }
+    },
+    {
+      "x": 62,
+      "y": 84,
+      "tipo": "motor",
+      "datos": {
+        "Código": "M-42 / M-43",
+        "Tipo": "",
+        "Potencia": "0.75 HP",
+        "Velocidad": "1,730 RPM",
+        "Rango": "",
+        "Descripción": ""
+      }
+    },
+    {
+      "x": 50,
+      "y": 86,
+      "tipo": "valvula",
+      "datos": {
+        "Código": "VA-51",
+        "Tipo": "Válvula automática",
+        "Potencia": "",
+        "Velocidad": "",
+        "Rango": "",
+        "Descripción": ""
+      }
+    }
+  ]
+}

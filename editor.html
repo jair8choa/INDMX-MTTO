@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editor de equipos</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+
+<nav>
+  <img src="imagenes/indmex.avif" alt="Indamex" class="logo">
+  <div class="botones">
+    <a class="boton-link" href="index.html">← Volver al visor</a>
+  </div>
+</nav>
+
+<main class="editor-main">
+  <div class="editor-barra">
+    <button id="btnAgregar">+ Agregar equipo</button>
+    <button id="btnGuardar" class="guardar">Guardar cambios</button>
+    <span id="estado" class="estado"></span>
+  </div>
+
+  <table class="tabla-equipos">
+    <thead>
+      <tr>
+        <th>Imagen</th>
+        <th>Categoría</th>
+        <th>X (%)</th>
+        <th>Y (%)</th>
+        <th>Código</th>
+        <th>Tipo</th>
+        <th>Potencia</th>
+        <th>Velocidad</th>
+        <th>Rango</th>
+        <th>Descripción</th>
+        <th></th>
+      </tr>
+    </thead>
+    <tbody id="cuerpoTabla"></tbody>
+  </table>
+</main>
+
+<script src="js/editor.js"></script>
+
+</body>
+</html>

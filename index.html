@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secador Interactivo</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/editor.css">
+</head>
+<body>
+
+<nav>
+  <img src="imagenes/indmex.avif" alt="Indamex" class="logo">
+  <button id="btnHome" class="btn-home">&#8962; HOME</button>
+  <div id="menu" class="botones"></div>
+  <div id="navExtra" class="botones"></div>
+  <div id="barraUsuario"></div>
+</nav>
+
+<main>
+  <div class="viewer" id="vistaViewer">
+    <div class="viewer-wrap" id="viewerWrap">
+      <img id="imagenGrande" src="" alt="Imagen seleccionada">
+      <div class="filtro-tipos" id="filtroTipos">
+        <label>
+          <input type="checkbox" data-tipo="motor" checked>
+          <span class="punto motor"></span> Motores
+        </label>
+        <label>
+          <input type="checkbox" data-tipo="valvula" checked>
+          <span class="punto valvula"></span> Válvulas
+        </label>
+        <label>
+          <input type="checkbox" data-tipo="sensor" checked>
+          <span class="punto sensor"></span> Sensores
+        </label>
+      </div>
+    </div>
+  </div>
+
+  <div id="vistaHome" class="vista-home oculta">
+    <h2 class="home-titulo">Resumen de equipos</h2>
+    <div id="homeContenido" class="home-grid"></div>
+  </div>
+</main>
+
+<div class="panel-overlay" id="panelOverlay">
+  <div class="panel" id="panel">
+    <span class="tag" id="panelTag"></span>
+    <h3 id="panelNombre"></h3>
+    <div class="semaforo-caja" id="panelSemaforo"></div>
+    <div class="panel-columnas" id="panelColumnas">
+      <div class="panel-columna" id="panelDatosIzq"></div>
+      <div class="panel-columna" id="panelDatosDer"></div>
+    </div>
+    <button class="cerrar" id="panelCerrar">Cerrar</button>
+  </div>
+</div>
+
+<script src="js/auth.js"></script>
+<script src="js/esquemas-equipos.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Motores - Secador Interactivo</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/crud.css">
+</head>
+<body>
+
+<nav>
+  <img src="imagenes/indmex.avif" alt="Indamex" class="logo">
+  <div class="botones">
+    <a class="boton-link" href="index.html">&larr; Volver al visor</a>
+    <a class="boton-link" href="editor-motores.html">Motores</a>
+    <a class="boton-link" href="editor-valvulas.html">Válvulas</a>
+    <a class="boton-link" href="editor-sensores.html">Sensores</a>
+  </div>
+  <div id="barraUsuario"></div>
+</nav>
+
+<main class="crud-main">
+  <div class="crud-barra">
+    <h2>Motores</h2>
+    <button id="btnNuevo">+ Agregar motor</button>
+    <span id="estado" class="estado"></span>
+  </div>
+
+  <table class="crud-tabla">
+    <thead>
+      <tr><th>Código</th><th>Resumen</th><th>Imagen</th><th>Estado</th><th></th></tr>
+    </thead>
+    <tbody id="cuerpoTabla"></tbody>
+  </table>
+
+  <div id="formOverlay" class="form-overlay">
+    <form id="formEquipo" class="form-equipo">
+      <h3 id="formTitulo">Nuevo motor</h3>
+      <div id="formCampos"></div>
+      <div class="form-acciones">
+        <button type="button" id="btnCancelar">Cancelar</button>
+        <button type="submit" class="guardar">Guardar</button>
+      </div>
+    </form>
+  </div>
+</main>
+
+<script src="js/auth.js"></script>
+<script src="js/esquemas-equipos.js"></script>
+<script>
+  var TIPO_ACTUAL = "motores";
+</script>
+<script src="js/crud.js"></script>
+
+</body>
+</html>
